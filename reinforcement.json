@@ -1,0 +1,87 @@
+{
+    "title": {
+        "media": {
+            "url": "https://i.postimg.cc/85zK6v2N/snarc.jpg",
+            "caption": "The SNARC (1951), the world's first reinforcement learning machine.",
+            "credit": "MIT Museum"
+        },
+        "text": {
+            "headline": "The Hidden Foundations of Reinforcement Learning",
+            "text": "<p>While modern AI seems new, the quest for machines that learn from 'pleasure and pain' dates back over a century. This timeline explores the lesser-known mathematical and biological breakthroughs that built the modern AI revolution.</p>"
+        }
+    },
+    "events": [
+        {
+            "start_date": { "year": "1913" },
+            "text": {
+                "headline": "1913: Markov’s Mathematical Breakthrough",
+                "text": "Andrey Markov analyzed thousands of letters of literature to prove that future events could be predicted based solely on the current state. This 'Markov Chain' became the mathematical heart of every Reinforcement Learning agent used today. It allows machines to make rapid decisions without needing to store a massive history of every past action."
+            },
+            "media": { "url": "https://i.postimg.cc/mD36WvWf/markov.jpg" }
+        },
+        {
+            "start_date": { "year": "1951" },
+            "text": {
+                "headline": "1951: The SNARC Learning Machine",
+                "text": "Marvin Minsky built the SNARC, which was the world's first physical reinforcement learning machine. Using 40 vacuum tubes, the machine successfully simulated a rat learning to navigate a maze through trial and error. This experiment proved that learning behavior could be replicated in physical hardware through electrical weight adjustments."
+            },
+            "media": { "url": "https://i.postimg.cc/fRdS5fNn/vacuum-tube.jpg" }
+        },
+        {
+            "start_date": { "year": "1956" },
+            "text": {
+                "headline": "1956: Soviet Optimal Control Theory",
+                "text": "In the USSR, Lev Pontryagin developed the 'Maximum Principle' to solve complex problems in optimal control. While Western researchers focused on different paths, this Soviet breakthrough provided a vital mathematical framework for calculating the best action sequences. It remains a foundational cornerstone for the development of modern robotics and autonomous systems."
+            },
+            "media": { "url": "https://i.postimg.cc/9F770Q8M/diagram.jpg" }
+        },
+        {
+            "start_date": { "year": "1971" },
+            "text": {
+                "headline": "1971: Learning in Automatic Systems",
+                "text": "Soviet scientist Ya. Z. Tsypkin published a revolutionary framework describing how machines can learn and adapt without a human teacher. His work on 'adaptation' predicted many modern RL algorithms decades before they were widely coded in Silicon Valley. This research shifted the focus toward machines that could improve their own performance through feedback."
+            },
+            "media": { "url": "https://i.postimg.cc/Xv7T6W1m/math.jpg" }
+        },
+        {
+            "start_date": { "year": "1981" },
+            "text": {
+                "headline": "1981: Linking Biology and Algorithms",
+                "text": "Sutton and Barto published a landmark paper linking models of animal psychology to modern machine learning algorithms. They proved that AI learning is mathematically identical to how animals learn to associate external stimuli with rewards. This bridge between biology and computer science defined the modern era of reinforcement learning research."
+            },
+            "media": { "url": "https://i.postimg.cc/fyL8pW9P/pavlov.jpg" }
+        },
+        {
+            "start_date": { "year": "1988" },
+            "text": {
+                "headline": "1988: The Failure of Neurogammon",
+                "text": "Gerald Tesauro created Neurogammon, a backgammon program trained using traditional human-supervised learning methods. Its failure to reach 'expert' level led him to realize that machines needed to learn from their own mistakes rather than just human examples. This critical shift in thinking directly led to the invention of Temporal Difference learning."
+            },
+            "media": { "url": "https://i.postimg.cc/pT3Y3y8G/backgammon.jpg" }
+        },
+        {
+            "start_date": { "year": "2004" },
+            "text": {
+                "headline": "2004: Autonomous Flight Breakthroughs",
+                "text": "Andrew Ng and his team used Reinforcement Learning to teach a helicopter to perform complex aerial stunts by practicing autonomously. The system 'watched' a human pilot and then refined its own movements through thousands of simulated trials. This project proved that RL could handle high-stakes, real-world physics and extremely complex robotics."
+            },
+            "media": { "url": "https://i.postimg.cc/brL69X49/helicopter.jpg" }
+        },
+        {
+            "start_date": { "year": "2017" },
+            "text": {
+                "headline": "2017: AlphaZero and Strategy Invention",
+                "text": "AlphaZero started from total ignorance and learned solely by playing against itself. Within just a few hours, it surpassed all human knowledge in the games of Chess and Go. This demonstrated that reinforcement learning can 'invent' creative strategies that humans have never imagined."
+            },
+            "media": { "url": "https://i.postimg.cc/TPxP3R38/alphago.jpg" }
+        },
+        {
+            "start_date": { "year": "2024" },
+            "text": {
+                "headline": "2024: RLHF and Modern AI Alignment",
+                "text": "Today, Reinforcement Learning from Human Feedback (RLHF) is the secret ingredient used to train large models like ChatGPT. By using human trainers to 'reward' better answers, these AI agents are becoming safer and more helpful to users. This technique ensures that machine learning remains aligned with human values."
+            },
+            "media": { "url": "https://i.postimg.cc/KzL2C70K/chatgpt.jpg" }
+        }
+    ]
+}

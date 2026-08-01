@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Evolution of Reinforcement Learning</title>
+    
+    <!-- TimelineJS CSS -->
+    <link title="timeline-styles" rel="stylesheet" 
+          href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css">
+
+    <!-- TimelineJS JavaScript -->
+    <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>
+</head>
+
+<body>      
+    <!-- The container where the timeline will appear -->
+    <div id="timeline-embed" style="width: 100%; height: 600px"></div>
+
+    <script type="text/javascript">
+        // This line tells TimelineJS to find your JSON file and build the timeline.
+        // It is more stable than using jQuery $.getJSON.
+        window.timeline = new TL.Timeline('timeline-embed', 'reinforcement.json');
+    </script>
+</body>
+</html>
